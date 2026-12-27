@@ -1,16 +1,17 @@
-## Hi there 👋
+# Wael Asiri
 
-<!--
-**wael-asiri/wael-asiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Operations & Reporting Specialist based in Riyadh, focused on KPI reporting, performance monitoring, and data analytics.
 
-Here are some ideas to get you started:
+## What I work with
+- Power BI dashboards and KPI reporting
+- Excel for analysis and operational reporting
+- SQL and Python for data analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Power BI projects
+1. HR Analytics
+2. Workforce Executive
+3. Retail Sales Performance
+4. Sales & Revenue Analytics
+5. Real Estate Rental Market — Riyadh Rental Index
+
+Portfolio: https://heyzine.com/flip-book/be9ba4d4e0.html
